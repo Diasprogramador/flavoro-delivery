@@ -1,0 +1,52 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 80;
+  background: rgba(5, 5, 5, 0.62);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  animation: fadeIn 0.18s ease-out;
+}
+
+.dialog {
+  width: 100%;
+  max-width: 340px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 20px;
+  padding: 22px;
+  animation: stampIn 0.32s cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+.dialog__title {
+  color: var(--text);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.dialog__text {
+  color: var(--text-dim);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-top: 8px;
+}
+
+.dialog__actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.dialog__btn {
+  flex: 1;
+  height: 46px;
+  font-size: 14px;
+}
+
+.dialog__btn.btn--ghost {
+  background: var(--surface-2);
+}

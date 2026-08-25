@@ -1,0 +1,261 @@
+.pay__title {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+
+.pay__methods {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pay__method {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  transition: transform 0.12s ease, border-color 0.15s ease;
+}
+
+.pay__method:hover {
+  border-color: var(--line-strong);
+}
+
+.pay__method:active {
+  transform: scale(0.99);
+}
+
+.pay__method.is-on {
+  border-color: var(--brand);
+}
+
+.pay__logo {
+  width: 46px;
+  height: 32px;
+  flex: none;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pay__method-info {
+  flex: 1;
+  text-align: left;
+  display: block;
+}
+
+.pay__method-name {
+  display: block;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pay__method-sub {
+  display: block;
+  color: var(--text-dim);
+  font-size: 11px;
+  font-weight: 500;
+  margin-top: 3px;
+}
+
+.pay__radio {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  border-radius: var(--r-full);
+  border: 1.6px solid #3a3a3a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.pay__radio.is-on {
+  border-color: var(--brand);
+  background: var(--brand);
+}
+
+.pay__addcard {
+  width: 100%;
+  margin-top: 12px;
+  background: var(--surface-2);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--r-md);
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  transition: transform 0.12s ease, border-color 0.15s ease;
+}
+
+.pay__addcard:hover {
+  border-color: var(--brand);
+}
+
+.pay__addcard:active {
+  transform: scale(0.99);
+}
+
+.pay__addcard-plus {
+  width: 26px;
+  height: 26px;
+  border-radius: var(--r-full);
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-size: 15px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pay__summary {
+  padding: 16px;
+  margin-top: 18px;
+}
+
+.pay__line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.pay__line--last {
+  margin-bottom: 0;
+}
+
+.pay__line-k {
+  color: var(--text-dim);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.pay__line-v {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pay__line-v--green {
+  color: var(--green);
+}
+
+/* Taxa cheia riscada quando o cupom zera a entrega */
+.pay__line-was {
+  color: var(--text-dim);
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: line-through;
+  margin-right: 6px;
+}
+
+.pay__foot {
+  padding-top: 14px;
+}
+
+.pay__totalrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.pay__total-k {
+  color: var(--text-dim);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pay__total-v {
+  color: var(--text);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+/* Folha inferior: adicionar cartão */
+.pay__sheet-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 70;
+  background: rgba(5, 5, 5, 0.6);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: flex-end;
+  animation: fadeIn 0.18s ease-out;
+}
+
+.pay__sheet {
+  width: 100%;
+  background: var(--surface);
+  border-top: 1px solid var(--line-strong);
+  border-radius: var(--r-xl) var(--r-xl) 0 0;
+  padding: 22px var(--pad-x) 24px;
+  animation: upIn 0.26s cubic-bezier(0.2, 0.9, 0.25, 1);
+}
+
+.pay__sheet-grab {
+  width: 44px;
+  height: 4px;
+  border-radius: var(--r-full);
+  background: var(--line-strong);
+  margin: 0 auto 18px;
+}
+
+.pay__sheet-title {
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 16px;
+}
+
+.pay__form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pay__card-number {
+  letter-spacing: 1.5px;
+}
+
+.pay__form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.pay__cvv {
+  width: 110px;
+  flex: none;
+}
+
+.pay__form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.pay__form-btn {
+  flex: 1;
+  height: 50px;
+  font-size: 15px;
+}
+
+.pay__form-btn.btn--ghost {
+  background: var(--surface-2);
+}

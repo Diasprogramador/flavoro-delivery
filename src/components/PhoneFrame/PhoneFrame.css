@@ -1,0 +1,76 @@
+.stage {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-outer);
+}
+
+.frame {
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  background: var(--bg-app);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* A partir do tablet o app volta a ser um aparelho centralizado, como no design. */
+@media (min-width: 760px) and (min-height: 720px) {
+  .stage {
+    padding: 28px;
+  }
+
+  .frame {
+    width: var(--app-w);
+    height: var(--app-h);
+    flex: none;
+    border: 1px solid var(--line-soft);
+    border-radius: 40px;
+    box-shadow: var(--shadow-frame);
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}
+
+.statusbar {
+  display: none;
+  height: 46px;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 26px 0 30px;
+  color: var(--text);
+}
+
+.statusbar__time {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.statusbar__icons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+@media (min-width: 760px) and (min-height: 720px) {
+  .statusbar {
+    display: flex;
+  }
+}
+
+/* Área onde as telas são montadas. */
+.frame__body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
