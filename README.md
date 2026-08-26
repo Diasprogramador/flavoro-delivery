@@ -5,6 +5,8 @@ diferentes e **cupons de desconto que valem de verdade no checkout**. São 12 te
 navegáveis — home, restaurante, prato, carrinho, pagamento, acompanhamento, busca,
 ofertas, favoritos, pedidos e perfil.
 
+**No ar:** https://flavoro-delivery-three.vercel.app
+
 React 19 + Vite + TypeScript, CSS puro com tokens de design. Sem backend: o catálogo
 é estático e o estado do cliente (carrinho, favoritos, cupom, pedido em andamento)
 vive no `localStorage`.
@@ -135,6 +137,18 @@ estáveis entre recargas, sem precisar escrever 900 campos à mão.
   é liberado e o pedido passa a aparecer em Pedidos e Acompanhar.
 - **Layout**: em telas grandes o app aparece na moldura de 390×844; no celular ocupa
   a tela inteira, sem a barra de status decorativa.
+
+## Deploy
+
+Publicado na Vercel a partir da branch `main` — cada push gera um novo deploy de
+produção. O `vercel.json` traz o único ajuste que um SPA precisa:
+
+```json
+{ "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }] }
+```
+
+Sem ele, abrir `/carrinho` direto na barra de endereços devolveria 404: o arquivo `carrinho.html` não existe no build, e é o React Router
+quem resolve a rota depois que a página carrega.
 
 ## Imagens
 
